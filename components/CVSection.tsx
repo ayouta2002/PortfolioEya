@@ -11,7 +11,7 @@ export default function CVSection() {
   const downloadCV = () => {
     const link = document.createElement("a");
     const cvFileName = language === "fr" 
-      ? "/CV_Eya_BenSlimane_fr.pdf" 
+      ? "/cv_fr_eya.pdf" 
       : "/CV_Eya_BenSlimane_en.pdf";
     link.href = cvFileName;
     link.download = `CV_Eya_BenSlimane_${language}.pdf`;
