@@ -1,4 +1,4 @@
-# Portfolio - Chayma Fouzri
+# Portfolio - EYA BEN SLIMANE
 
 Portfolio professionnel moderne développé avec Next.js 14, TypeScript et Tailwind CSS.
 
@@ -34,9 +34,9 @@ npm start
    ```bash
    git init
    git add .
-   git commit -m "Initial commit: Portfolio Chayma Fouzri"
+   git commit -m "Initial commit: Portfolio EYA BEN SLIMANE"
    git branch -M main
-   git remote add origin https://github.com/VOTRE_USERNAME/portdellio.git
+   git remote add origin https://github.com/ayouta2002/portdellio.git
    git push -u origin main
    ```
 
@@ -93,6 +93,7 @@ portdellio/
 Le portfolio supporte deux langues:
 - 🇫🇷 Français (par défaut)
 - 🇬🇧 English
+- DE Germany
 
 Le choix de langue est sauvegardé dans le localStorage.
 
@@ -105,11 +106,11 @@ Le choix de langue est sauvegardé dans le localStorage.
 
 ## 📄 Licence
 
-Ce projet est privé et appartient à Chayma Fouzri.
+Ce projet est privé et appartient à EYA BEN SLIMANE.
 
 ## 👤 Auteur
 
 **Chayma Fouzri**
-- Email: chaymafouzri@gmail.com
-- LinkedIn: [chayma-fouzri](https://www.linkedin.com/in/chayma-fouzri)
-- GitHub: [FouzriChayma](https://github.com/FouzriChayma)
+- Email: benslimeneya25@gmail.com
+- LinkedIn: [EYA-BEN-SLIMANE](https://www.linkedin.com/in/eya-benslimen-77bb15348/)
+- GitHub: [EYA-BEN-SLIMANE](https://github.com/ayouta2002)
